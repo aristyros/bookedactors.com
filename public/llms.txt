@@ -7,7 +7,7 @@
 - Rehearse without a scene partner: the audition reader plays the other characters in a natural voice, waits while you speak, and comes in on your last word. Speech is recognised on the phone; no audio leaves it during a rehearsal.
 - Memorize lines: run the scene as often as you like, and say "line" when you blank so the reader feeds you the next few words.
 - Record self tapes without a reader: the same scene with the camera on. Takes save to the Photos library and never leave the phone.
-- Track: log auditions, see auditions per year, yes rate, who calls you in most, and a Wrapped at the end of the year. Signing in (Apple or Google) is needed only for the log.
+- Track: log auditions, see auditions per year, win rate, who calls you in most, and a Wrapped at the end of the year. Signing in (Apple or Google) is needed only for the log.
 
 ## Privacy
 Scripts, rehearsals and self tapes are not used to train AI, by Booked or by the services behind the reader (OpenAI for parsing the script, ElevenLabs for the voices). Self tapes are never uploaded. Analytics are product interaction only, never script text. Accounts can be deleted from inside the app.
