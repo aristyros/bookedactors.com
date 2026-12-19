@@ -47,11 +47,11 @@ p { margin: 0 0 14px; }
 .store.soon { background: var(--soft); color: var(--muted); border: 1px solid var(--rule); cursor: default; }
 .store.soon:hover { text-decoration: none; }
 .stores-note { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
-/* The Android waitlist opener: a real button in the badge's shape, the only live one before launch */
-button.store.play { font: inherit; border: 0; cursor: pointer; background: var(--yellow); color: #111; box-shadow: 0 2px 10px rgba(0,0,0,0.18); }
-button.store.play:hover { filter: brightness(0.96); }
-button.store.play:active { transform: translateY(1px); }
-button.store.play small { opacity: 0.75; }
+/* The Google Play badge: the yellow pill */
+.store.play { font: inherit; border: 0; cursor: pointer; text-decoration: none; background: var(--yellow); color: #111; box-shadow: 0 2px 10px rgba(0,0,0,0.18); }
+.store.play:hover { filter: brightness(0.96); text-decoration: none; }
+.store.play:active { transform: translateY(1px); }
+.store.play small { opacity: 0.75; }
 /* iPhone waitlist, until the App Store badge replaces it: the ink pill, same shape as the Play button. */
 .store.apple { font: inherit; border: 0; cursor: pointer; text-decoration: none; background: var(--ink); color: var(--paper); box-shadow: 0 2px 10px rgba(0,0,0,0.18); }
 a.store.apple:hover { text-decoration: none; filter: brightness(1.15); }

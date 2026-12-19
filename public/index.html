@@ -27,7 +27,7 @@
         "name": "Booked",
         "url": "https://bookedactors.com/",
         "applicationCategory": "LifestyleApplication",
-        "operatingSystem": "iOS",
+        "operatingSystem": "iOS, Android",
         "inLanguage": "en",
         "downloadUrl": "https://apps.apple.com/app/id6818271531",
         "image": "https://bookedactors.com/icon.png",
@@ -59,6 +59,7 @@
         "author": { "@type": "Person", "name": "Aris Tyros", "jobTitle": "Actor" },
         "sameAs": [
           "https://apps.apple.com/app/id6818271531",
+          "https://play.google.com/store/apps/details?id=com.aristyros.booked",
           "https://www.instagram.com/bookedactors",
           "https://www.tiktok.com/@bookedactors",
           "https://www.youtube.com/@bookedactors",
@@ -80,14 +81,14 @@
           { "@type": "Question", "name": "Is there an app to help me memorize lines?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Booked runs the scene with you as many times as you like. The reader plays the other characters, so you memorize your lines on their cues, the way you'll play them in the room. When you blank, call \"line\" and it feeds you the next few words." } },
           { "@type": "Question", "name": "How can I learn lines faster?", "acceptedAnswer": { "@type": "Answer", "text": "Run the scene out loud, with a reader, as many times as it takes. When you blank, call \"line\" and Booked feeds you the next few words instead of you stopping to look at the page." } },
           { "@type": "Question", "name": "Can I rehearse a scene without a scene partner?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Booked's reader plays every other character, waits for you, and picks up on your last word. Rehearse at 11 p.m. or ten minutes before you tape, as often as you need." } },
-          { "@type": "Question", "name": "What do I need?", "acceptedAnswer": { "@type": "Answer", "text": "An iPhone and the PDF of your sides. Booked reads it and works out who says what." } },
+          { "@type": "Question", "name": "What do I need?", "acceptedAnswer": { "@type": "Answer", "text": "An iPhone or Android phone and the PDF of your sides. Booked reads it and works out who says what." } },
           { "@type": "Question", "name": "How do I get sides from my email into Booked?", "acceptedAnswer": { "@type": "Answer", "text": "Open the email, tap the PDF, tap Share, pick Booked. The first time, Booked is under More: tap More, then Edit, then the + beside Booked, then the checkmark to save." } },
           { "@type": "Question", "name": "Does it work with my sides as they come?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. PDFs from casting or your agent, including scans with your start and end marks. A sharp scan works; a blurry photo of a page may not." } },
           { "@type": "Question", "name": "Is Booked free?", "acceptedAnswer": { "@type": "Answer", "text": "Downloading, tracking your auditions and the demo scene are free. A reader for your own sides comes with a monthly subscription, priced well under hiring a reader." } },
           { "@type": "Question", "name": "Does Booked learn from my scripts or my tapes?", "acceptedAnswer": { "@type": "Answer", "text": "No. Your scripts, rehearsals and self tapes are not used to train AI, by us or by the services behind the reader. Takes never leave your phone." } },
           { "@type": "Question", "name": "Is Booked on the App Store?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for iPhone: https://apps.apple.com/app/id6818271531" } },
           { "@type": "Question", "name": "What languages does Booked work in?", "acceptedAnswer": { "@type": "Answer", "text": "English, French, German and Spanish. The app itself is in English, but upload sides in French, German or Spanish and the reader reads the other lines and follows you in that language. Want Booked in another language or country? Join the waitlist on bookedactors.com and tell us where you are and the language you act in." } },
-          { "@type": "Question", "name": "Is there an Android version of Booked?", "acceptedAnswer": { "@type": "Answer", "text": "After iPhone. Leave your email on bookedactors.com and you'll get one note when it's on Google Play." } },
+          { "@type": "Question", "name": "Is there an Android version of Booked?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, on Google Play: https://play.google.com/store/apps/details?id=com.aristyros.booked" } },
           { "@type": "Question", "name": "Can I talk to a person?", "acceptedAnswer": { "@type": "Answer", "text": "You can talk to Aris, the actor who made Booked: aris@bookedactors.com, or Message Aris from inside the app." } }
         ]
       }
@@ -116,11 +117,10 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.2zM13.9 5c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>
         <span><small id="elsewhere-small">Not in your country yet</small><b>Join the waitlist</b></span>
       </button>
-      <button class="store play" type="button" id="android-button" aria-controls="waitlist" aria-expanded="false"
-              data-platform="android" data-title="Booked on Android" data-store="Google Play">
+      <a class="store play" id="play-button" href="https://play.google.com/store/apps/details?id=com.aristyros.booked">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.2c-.3.3-.4.7-.4 1.2v17.2c0 .5.1.9.4 1.2l.1.1 9.6-9.7v-.2L3.7 2.1l-.1.1zm12.9 12.9L13.3 12v-.2l3.2-3.2.1.1 3.8 2.2c1.1.6 1.1 1.6 0 2.2l-3.8 2.1-.1-.1zM15.7 15.9 12.4 12 3.6 21.8c.4.4.9.4 1.6.1l10.5-6zM15.7 8.1 5.2 2.1c-.7-.4-1.2-.3-1.6.1l8.8 8.8 3.3-2.9z"/></svg>
-        <span><small>Android?</small><b>Join the waitlist</b></span>
-      </button>
+        <span><small>Get it on</small><b>Google Play</b></span>
+      </a>
     </div>
     <p class="inapp-hint" id="inapp-hint" hidden>Not opening? Tap ••• at the top and choose Open in browser.</p>
 
@@ -202,14 +202,14 @@
     <details><summary>Is there an app to help me memorize lines?</summary><p>Yes. Booked runs the scene with you as many times as you like. The reader plays the other characters, so you memorize your lines on their cues, the way you'll play them in the room. When you blank, call &ldquo;line&rdquo; and it feeds you the next few words.</p></details>
     <details><summary>How can I learn lines faster?</summary><p>Run the scene out loud, with a reader, as many times as it takes. When you blank, call &ldquo;line&rdquo; and Booked feeds you the next few words instead of you stopping to look at the page.</p></details>
     <details><summary>Can I rehearse a scene without a scene partner?</summary><p>Yes. Booked's reader plays every other character, waits for you, and picks up on your last word. Rehearse at 11 p.m. or ten minutes before you tape, as often as you need.</p></details>
-    <details><summary>What do I need?</summary><p>An iPhone and the PDF of your sides. Booked reads it and works out who says what.</p></details>
+    <details><summary>What do I need?</summary><p>An iPhone or Android phone and the PDF of your sides. Booked reads it and works out who says what.</p></details>
     <details><summary>How do I get sides from my email into Booked?</summary><p>Open the email, tap the PDF, tap Share, pick Booked. The first time, Booked is under More: tap More, then Edit, then the + beside Booked, then the checkmark to save. The <a href="support.html#email">support page</a> walks through it with pictures.</p></details>
     <details><summary>Does it work with my sides as they come?</summary><p>Yes. PDFs from casting or your agent, including scans with your start and end marks. A sharp scan works; a blurry photo of a page may not.</p></details>
     <details><summary>Is it free?</summary><p>Downloading, tracking your auditions and the demo scene are free. A reader for your own sides comes with a monthly subscription, priced well under hiring a reader.</p></details>
     <details><summary>Does it learn from my scripts or my tapes?</summary><p>No. Your scripts, rehearsals and self tapes are not used to train AI, by us or by the services behind the reader. Takes never leave your phone.</p></details>
     <details><summary>Is Booked on the App Store?</summary><p>Yes, for iPhone. <a href="https://apps.apple.com/app/id6818271531">Get it on the App Store</a>.</p></details>
     <details><summary>What languages does Booked work in?</summary><p>English, French, German and Spanish. The app itself is in English, but upload sides in French, German or Spanish and the reader reads the other lines and follows you in that language. Want Booked in another language or country? <a href="#elsewhere">Join the waitlist</a> and tell us where you are and the language you act in.</p></details>
-    <details><summary>Android version?</summary><p>After iPhone. <a href="#android">Leave your email</a> and you'll get one note when it's on Google Play.</p></details>
+    <details><summary>Android version?</summary><p>Yes. <a href="https://play.google.com/store/apps/details?id=com.aristyros.booked">Get it on Google Play</a>.</p></details>
     <details><summary>Can I talk to a person?</summary><p>You can talk to me. <a href="mailto:aris@bookedactors.com?subject=Booked">aris@bookedactors.com</a>, or Message Aris from inside the app.</p></details>
   </section>
 
@@ -231,7 +231,7 @@
   <small>Tap anywhere to close</small>
 </div>
 <dialog class="waitlist" id="waitlist" aria-labelledby="waitlist-title">
-  <h3 id="waitlist-title">Booked on Android</h3>
+  <h3 id="waitlist-title">Booked in your country</h3>
   <div class="extra" id="waitlist-extra" hidden>
     <label class="wide"><span>Country</span><select id="waitlist-country"></select></label>
     <label><span>I act in</span><select id="waitlist-language">
@@ -244,7 +244,7 @@
     <input type="email" name="email" id="waitlist-email" placeholder="you@email.com" autocomplete="email" inputmode="email" required aria-label="Email" />
     <button type="submit" id="waitlist-button">Join</button>
   </form>
-  <p class="why" id="waitlist-why">One email when it's on Google Play. Nothing else.</p>
+  <p class="why" id="waitlist-why">One email when Booked opens in your country. Nothing else.</p>
   <p class="done" id="waitlist-done" hidden>You're on the list. Break a leg.</p>
   <p class="err" id="waitlist-err" hidden>That didn't go through. Try again, or email aris@bookedactors.com.</p>
   <button type="button" class="close" id="waitlist-close" aria-label="Close">&times;</button>
@@ -277,7 +277,8 @@
     card.addEventListener("click", function () { card.hidden = true; });
   })();
   // Waitlists: one row in Supabase `waitlist` (anon insert only).
-  //  android:   platform "android", as before.
+  //  Android is on Google Play in the same countries (Dec 19 2026): its badge links to the store, and the old
+  //  Android-only waitlist is gone. bookedactors.com/#android goes to the store, or to this waitlist elsewhere.
   //  elsewhere: iPhone users outside the App Store countries (LIVE) (Nov 26 2026), platform "ios"
   //             plus country (prefilled from /api/geo, editable) and the language they act in.
   // In the App Store countries (LIVE) the page is unchanged: the App Store badge, no waitlist in the hero.
@@ -304,9 +305,11 @@
     });
     var appleButton = document.getElementById("apple-button");
     var elsewhereButton = document.getElementById("elsewhere-button");
-    var openers = { android: document.getElementById("android-button"), elsewhere: elsewhereButton };
-    var platform = "android";
-    var LIVE = { US: 1, GB: 1, IE: 1, CA: 1, AU: 1, NZ: 1, DE: 1, AT: 1, FR: 1, ES: 1, AR: 1, MX: 1, ZA: 1, SG: 1 };   // the 14 App Store countries (Dec 9 2026)
+    var playButton = document.getElementById("play-button");
+    var PLAY = "https://play.google.com/store/apps/details?id=com.aristyros.booked";
+    var openers = { elsewhere: elsewhereButton };
+    var platform = "elsewhere";
+    var LIVE = { US: 1, GB: 1, IE: 1, CA: 1, AU: 1, NZ: 1, DE: 1, AT: 1, FR: 1, ES: 1, AR: 1, MX: 1, ZA: 1, SG: 1 };   // the 14 countries, App Store (Dec 9 2026) and Google Play (Dec 19 2026)
     var THE = { AE: 1, BS: 1, CD: 1, CF: 1, CG: 1, DO: 1, GM: 1, KM: 1, KY: 1, MH: 1, MV: 1, NL: 1, PH: 1, SB: 1, SC: 1, TC: 1, VA: 1 };
     var CODES = "AD AE AF AG AI AL AM AO AR AT AW AZ BA BB BD BE BF BG BH BI BJ BM BN BO BR BS BT BW BY BZ CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FO FR GA GD GE GH GI GL GM GN GQ GR GT GW GY HK HN HR HT HU ID IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MO MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR OM PA PE PG PH PK PL PR PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TC TD TG TH TJ TL TM TN TO TR TT TV TW TZ UA UG UY UZ VA VC VE VN VU WS XK YE ZA ZM ZW".split(" ");
     var names = null;
@@ -319,44 +322,41 @@
       .forEach(function (p) { var o = document.createElement("option"); o.value = p[0]; o.textContent = p[1]; countrySel.appendChild(o); });
     var pick = document.createElement("option"); pick.value = ""; pick.textContent = "Choose your country";
     countrySel.insertBefore(pick, countrySel.firstChild);
-    function open(which) {
-      platform = openers[which] ? which : "android";
-      var o = openers[platform];
-      if (platform === "elsewhere") {
-        title.textContent = detected ? "Booked in " + withThe(detected) : "Booked in your country";
-        why.textContent = "One email when Booked opens in your country. Nothing else.";
-        countrySel.value = detected || "";
-        extra.hidden = false; otherLanguage.hidden = languageSel.value !== "Other";
-      } else {
-        title.textContent = o.getAttribute("data-title");
-        why.textContent = "One email when it's on " + o.getAttribute("data-store") + ". Nothing else.";
-        extra.hidden = true; otherLanguage.hidden = true;
-      }
+    function open() {
+      platform = "elsewhere";
+      var o = elsewhereButton;
+      title.textContent = detected ? "Booked in " + withThe(detected) : "Booked in your country";
+      why.textContent = "One email when Booked opens in your country. Nothing else.";
+      countrySel.value = detected || "";
+      extra.hidden = false; otherLanguage.hidden = languageSel.value !== "Other";
       done.textContent = "You're on the list. Break a leg.";
       form.hidden = false; done.hidden = true; err.hidden = true; button.disabled = false; why.hidden = false;
       if (typeof box.showModal === "function") box.showModal(); else box.setAttribute("open", "");
       o.setAttribute("aria-expanded", "true");
-      if (platform !== "elsewhere") setTimeout(function () { input.focus(); }, 50);
     }
     function close() { if (box.open) box.close(); Object.keys(openers).forEach(function (k) { openers[k].setAttribute("aria-expanded", "false"); }); }
     Object.keys(openers).forEach(function (k) { openers[k].addEventListener("click", function () { open(k); }); });
     document.getElementById("waitlist-close").addEventListener("click", close);
     box.addEventListener("click", function (e) { if (e.target === box) close(); });   // the backdrop
-    document.querySelectorAll('a[href="#android"], a[href="#elsewhere"]').forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); open(a.getAttribute("href").slice(1)); }); });
-    // Outside the App Store countries (LIVE): swap the App Store badge for the waitlist.
+    document.querySelectorAll('a[href="#elsewhere"]').forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); open(a.getAttribute("href").slice(1)); }); });
+    // Outside the 14 countries (LIVE): swap both store badges for the waitlist.
     function applyCountry(code) {
       code = String(code || "").toUpperCase();
-      if (!/^[A-Z]{2}$/.test(code) || LIVE[code]) return;
-      detected = code;
-      document.getElementById("elsewhere-small").textContent = "Booked isn't in " + withThe(code) + " yet";
-      appleButton.hidden = true;
-      elsewhereButton.hidden = false;
+      var outside = /^[A-Z]{2}$/.test(code) && !LIVE[code];
+      if (outside) {
+        detected = code;
+        document.getElementById("elsewhere-small").textContent = "Booked isn't in " + withThe(code) + " yet";
+        appleButton.hidden = true;
+        playButton.hidden = true;
+        elsewhereButton.hidden = false;
+      }
+      // The old Android waitlist address: the store where Booked is live, the waitlist elsewhere.
+      if (location.hash === "#android") { if (outside) { phoneSel.value = "android"; open(); } else location.replace(PLAY); }
     }
     var forced = "";
     try { forced = new URLSearchParams(location.search).get("country") || ""; } catch (e) {}
     if (forced) applyCountry(forced);
-    else fetch("/api/geo", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) { applyCountry(j.country); }).catch(function () {});
-    if (location.hash === "#android") open("android");
+    else fetch("/api/geo", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) { applyCountry(j.country); }).catch(function () { applyCountry(""); });
     if (location.hash === "#elsewhere") open("elsewhere");
     if (location.hash === "#apple") location.replace("https://apps.apple.com/app/id6818271531");
     var URL = "https://nevtprygfiepwtdfacuh.supabase.co/rest/v1/waitlist";
