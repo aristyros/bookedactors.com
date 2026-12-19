@@ -185,6 +185,8 @@ footer .social svg { width: 22px; height: 22px; fill: currentColor; }
 /* Waitlist for iPhone users outside the six storefronts (Nov 26 2026).
    The hero button replaces the App Store badge only there; same ink pill, no Apple logo. */
 button.store.apple.elsewhere:hover { filter: brightness(1.15); }
+/* No logo on it: the waitlist is for iPhone and Android alike. */
+button.store.apple.elsewhere { padding: 0 18px; }
 button.store.apple.elsewhere[hidden], .store[hidden] { display: none; }
 .waitlist .extra { display: flex; gap: 8px; margin: 0 0 8px; }
 .waitlist .extra[hidden] { display: none; }
