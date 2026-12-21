@@ -275,7 +275,7 @@
     });
     card.addEventListener("click", function () { card.hidden = true; });
   })();
-  // Waitlists: one row in Supabase `waitlist` (anon insert only).
+  // Waitlists: one row in Supabase `waitlist`, written by the `waitlist_join` function.
   //  Android is on Google Play in the same countries (Dec 19 2026): its badge links to the store, and the old
   //  Android-only waitlist is gone. bookedactors.com/#android goes to the store, or to this waitlist elsewhere.
   //  elsewhere: iPhone users outside the App Store countries (LIVE) (Nov 26 2026), platform "ios"
@@ -358,7 +358,7 @@
     else fetch("/api/geo", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (j) { applyCountry(j.country); }).catch(function () { applyCountry(""); });
     if (location.hash === "#elsewhere") open("elsewhere");
     if (location.hash === "#apple") location.replace("https://apps.apple.com/app/id6818271531");
-    var URL = "https://nevtprygfiepwtdfacuh.supabase.co/rest/v1/waitlist";
+    var URL = "https://nevtprygfiepwtdfacuh.supabase.co/rest/v1/rpc/waitlist_join";
     var KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im5ldnRwcnlnZmllcHd0ZGZhY3VoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAyNTg0NTUsImV4cCI6MjEwNTgzNDQ1NX0.Q6Hl50d9VvXKE_s4CB4-ZZ3qiFJA23WiXNoUf5CaAQQ";
     form.addEventListener("submit", function (e) {
       e.preventDefault();
@@ -376,12 +376,13 @@
         row = { email: email, platform: phoneSel.value, country: countrySel.value, language: language };
       }
       button.disabled = true;
+      // Through waitlist_join, so someone already on the list can add their country (a plain insert of a known email was refused).
       fetch(URL, {
         method: "POST",
-        headers: { "apikey": KEY, "Authorization": "Bearer " + KEY, "Content-Type": "application/json", "Prefer": "return=minimal" },
-        body: JSON.stringify(row)
+        headers: { "apikey": KEY, "Authorization": "Bearer " + KEY, "Content-Type": "application/json" },
+        body: JSON.stringify({ p_email: row.email, p_platform: row.platform, p_country: row.country || null, p_language: row.language || null })
       }).then(function (r) {
-        if (r.ok || r.status === 409) {
+        if (r.ok) {
           if (row.country) done.textContent = "You're on the list. We'll email you when Booked opens in " + withThe(row.country) + ".";
           form.hidden = true; extra.hidden = true; otherLanguage.hidden = true; why.hidden = true; done.hidden = false;
         }
